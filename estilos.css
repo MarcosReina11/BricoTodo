@@ -1,0 +1,67 @@
+
+body {
+    background-image: url("https://images.unsplash.com/photo-1504148455328-c376907d081c");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Título principal */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 50px;
+    color: #D2691E;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    color: #00008B;
+}
+
+/* Títulos de secciones */
+h3 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    color: #008B8B;
+}
+
+/* Párrafos y listas */
+p, li {
+    font-family: Arial, sans-serif;
+}
+
+/* Enlaces visitados */
+a:visited {
+    color: grey;
+}
+
+/* Enlaces al pasar el ratón */
+a:hover {
+    font-weight: bold;
+    color: red;
+}
+
+/* Enlaces activos */
+a:active {
+    color: green;
+}
+
+/* Tabla */
+table {
+    width: 33%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: AntiqueWhite;
+    border: 1px solid brown;
+}
+
+th, td {
+    border: 1px solid brown;
+    padding: 5px;
+    text-align: center;
+}
+

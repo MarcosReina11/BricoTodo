@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Información</title>
+
+    <style>
+        body {
+            background-color: AntiqueWhite;
+        }
+
+        label {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+        }
+
+        h1 {
+            font-family: Arial, sans-serif;
+            font-size: 25px;
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Formulario de Información</h1>
+
+    <form action="formulario.php" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Sus Datos</legend>
+
+            <p>
+                <label for="nombreyapellidos">Nombre y apellidos:</label>
+                <input type="text" id="nombreyapellidos"
+                       name="nombreyapellidos" maxlength="50">
+            </p>
+
+            <p>
+                <label for="contrasena">Contraseña:</label>
+                <input type="password" id="contrasena"
+                       name="contrasena" maxlength="8">
+            </p>
+
+            <p>
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario"
+                       name="usuario" value="anónimo" disabled>
+            </p>
+
+            <p>
+                <label>Nivel:</label>
+            </p>
+
+            <p>
+                <input type="radio" id="profesional"
+                       name="nivel" value="Profesional">
+                <label for="profesional">Profesional</label>
+            </p>
+
+            <p>
+                <input type="radio" id="avanzado"
+                       name="nivel" value="Avanzado" checked>
+                <label for="avanzado">Avanzado</label>
+            </p>
+
+            <p>
+                <input type="radio" id="principiante"
+                       name="nivel" value="Principiante">
+                <label for="principiante">Principiante</label>
+            </p>
+
+        </fieldset>
+
+        <p>
+            <label for="nacionalidad">Nacionalidad:</label>
+            <select id="nacionalidad" name="nacionalidad">
+                <option value="España" selected>España</option>
+                <option value="Francia">Francia</option>
+                <option value="Italia">Italia</option>
+                <option value="Portugal">Portugal</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="descripcion">Descripción:</label>
+            <textarea id="descripcion" name="descripcion"
+                      rows="3" cols="30"></textarea>
+        </p>
+
+        <p>
+            <input type="checkbox" id="deseo"
+                   name="deseo" checked>
+            <label for="deseo">
+                Deseo recibir información sobre novedades y ofertas
+            </label>
+        </p>
+
+        <p>
+            <input type="checkbox" id="condiciones" name="condiciones">
+            <label for="condiciones">
+                Declaro haber leído y aceptar las condiciones generales
+                del programa y la normativa sobre protección de datos
+            </label>
+        </p>
+
+        <p>
+            <label for="foto">Adjuntar foto:</label>
+            <input type="file" id="foto" name="foto">
+        </p>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar datos">
+        </p>
+
+    </form>
+
+    <a href="index.html">Volver a la página principal</a>
+
+</body>
+</html>
+
